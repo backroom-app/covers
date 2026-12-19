@@ -117,7 +117,7 @@ return {
     name: 'Cover Art',
     version: '1.0.0',
     author: 'Backroom',
-    description: 'Sharper and other album covers from the Cover Art Archive (MusicBrainz).',
+    description: 'Sources from the Cover Art Archive (MusicBrainz): finds sharper and other album covers.',
     type: 'COVERS',
     hosts: ['musicbrainz.org', 'coverartarchive.org', 'archive.org'],
     getCovers: getCovers,
